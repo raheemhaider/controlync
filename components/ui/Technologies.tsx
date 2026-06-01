@@ -1,16 +1,19 @@
 export default function Technologies() {
   const technologies = [
-    { name: "Beckhoff", image: "/tech/beckhoff.png" },
-    { name: "TwinCAT 3", image: "/tech/twincat3.png" },
-    { name: "EtherCAT", image: "/tech/ethercat.png" },
-    { name: "TwinSAFE", image: "/tech/twinsafe.png" },
-    { name: "C#", image: "/tech/csharp.png" },
-    { name: "WPF", image: "/tech/wpf.png" },
-    { name: "SQL Server", image: "/tech/sql.png" },
-    { name: "OPC UA", image: "/tech/opc.png" },
-    { name: "Modbus TCP/IP", image: "/tech/modbus.png" },
-    { name: "REST APIs", image: "/tech/restapi.png" },
-  ]
+  { name: "Beckhoff", image: "/tech/beckhoff.png" },
+  { name: "TwinCAT 3", image: "/tech/twincat3.png" },
+  { name: "EtherCAT", image: "/tech/ethercat.png" },
+  { name: "TwinSAFE", image: "/tech/twinsafe.png" },
+  { name: "C#", image: "/tech/csharp.png" },
+  { name: "WPF", image: "/tech/wpf.png" },
+  { name: "SQL Server", image: "/tech/sql.png" },
+  { name: "OPC UA", image: "/tech/opc.png" },
+  { name: "Modbus TCP/IP", image: "/tech/modbus.png" },
+  { name: "REST APIs", image: "/tech/restapi.png" },
+  { name: "Rockwell", image: "/tech/rockwell.png" },
+  { name: "Universal Robots", image: "/tech/ur.png" },
+]
+  
 
   return (
     <section className="bg-gradient-to-b from-[#04142C] to-[#071E3D] py-12">

@@ -10,14 +10,14 @@ export default function Navbar() {
         />
 
         <div className="hidden md:flex gap-10 font-medium text-zinc-700">
-          <a href="#services">Services</a>
-          <a href="#technologies">Technologies</a>
-          <a href="#contact">Contact</a>
         </div>
 
-        <button className="bg-red-600 text-white px-6 py-3 rounded-lg">
+        <a
+          href="#contact"
+          className="bg-red-600 text-white px-6 py-3 rounded-lg inline-block"
+        >
           Get In Touch
-        </button>
+        </a>
 
       </div>
     </nav>

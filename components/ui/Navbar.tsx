@@ -6,7 +6,7 @@ export default function Navbar() {
         <img
         src="/logo.png"
         alt="Controlync"
-        className="h-32 w-auto"
+        className="h-25 w-auto"
         />
 
         <div className="hidden md:flex gap-10 font-medium text-zinc-700">

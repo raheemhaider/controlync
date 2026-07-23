@@ -12,6 +12,7 @@ export default function Technologies() {
   { name: "REST APIs", image: "/tech/restapi.png" },
   { name: "Rockwell", image: "/tech/rockwell.png" },
   { name: "Universal Robots", image: "/tech/ur.png" },
+  { name: "ABB Robots", image: "/tech/abb-logo.png" },
 ]
   
 

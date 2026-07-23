@@ -6,14 +6,14 @@ export default function Navbar() {
         <img
         src="/logo.png"
         alt="Controlync"
-        className="h-25 w-auto"
+        className="h-20 w-auto"
         />
 
         <div className="hidden md:flex gap-10 font-medium text-zinc-700">
         </div>
 
         <a
-          href="#contact"
+          href="#contact" // 
           className="bg-red-600 text-white px-6 py-3 rounded-lg inline-block"
         >
           Get In Touch
